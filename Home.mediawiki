@@ -1,6 +1,6 @@
-# Welcome to the ansible wiki!
+=Welcome to the ansible wiki!=
 
-## Example CMD
+==Example CMD==
 
 Command can be run as a user with sudo rights. <br>
  ansible-playbook updateubuntu.yml --ask-sudo-pass`
