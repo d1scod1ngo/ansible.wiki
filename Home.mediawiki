@@ -10,3 +10,7 @@ By adding the -k the users ssh password will be promoted for. Use if SSH keys ar
 
 List hosts<br> 
  ansible all --list-hosts
+
+===Ubuntu 18.04===
+On Ubuntu 18, the host machine will need python-pip. 
+ sudo apt-get install python-pip 
